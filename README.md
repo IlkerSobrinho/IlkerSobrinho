@@ -47,8 +47,18 @@
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
 | **[Network Auditor](https://github.com/IlkerSobrinho/network-auditor)** | Mapeamento de rede, detecção de ARP Spoofing e varredura de portas com Nmap | Python, Scapy, Nmap |
-| **[CyberShield Auditor](https://github.com/IlkerSobrinho/iAxSpam)** | Detector de phishing e spam usando NLP e Random Forest | Python, Machine Learning, NLP |
+| **[iAxSpam](https://github.com/IlkerSobrinho/iAxSpam)** ⭐ | Detector de phishing/spam em PT-BR: ensemble de ML, análise de URLs e UI moderna | Python, scikit-learn, Gradio, pytest |
 | **[Sistema Auth](https://github.com/IlkerSobrinho/sistema-auth)** | Arquitetura de autenticação e hardening de servidores | MariaDB, Segurança |
+
+---
+
+### 🧭 Em construção (plano de estudos)
+
+- [ ] **iAxSpam** v2 — API REST + Docker + análise de cabeçalhos `.eml`
+- [ ] **Log Sentinel** — analisador de logs SSH/Nginx com detecção de força bruta
+- [ ] **Hardening Checker** — auditoria CIS-lite de servidores Linux em Bash/Python
+- [ ] **Port Watch** — monitor de portas com alertas (Nmap + Telegram)
+- [ ] **Homelab IaC** — laboratório de segurança com Docker Compose
 
 ---
 
