@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   
   # Olá! Eu sou o Ilker 👋
   
@@ -49,14 +49,16 @@
 | **[Network Auditor](https://github.com/IlkerSobrinho/network-auditor)** | Mapeamento de rede, detecção de ARP Spoofing e varredura de portas com Nmap | Python, Scapy, Nmap |
 | **[iAxSpam 2.0](https://github.com/IlkerSobrinho/iAxSpam-2.0)** ⭐ | Detector de phishing/spam em PT-BR: ensemble de ML, análise de URLs e UI moderna | Python, scikit-learn, Gradio, pytest |
 | **[Sistema Auth](https://github.com/IlkerSobrinho/sistema-auth)** | Arquitetura de autenticação e hardening de servidores | MariaDB, Segurança |
+| **[Log Sentinel](https://github.com/IlkerSobrinho/log-sentinel)** | Detecção de força bruta, scans e payloads em logs SSH/Nginx | Python, Blue Team |
+| **[Hardening Checker](https://github.com/IlkerSobrinho/hardening-checker)** | Auditoria de hardening Linux (SSH, contas, kernel, firewall) | Python, Linux, CIS |
 
 ---
 
 ### 🧭 Em construção (plano de estudos)
 
 - [ ] **iAxSpam** v2 — API REST + Docker + análise de cabeçalhos `.eml`
-- [ ] **Log Sentinel** — analisador de logs SSH/Nginx com detecção de força bruta
-- [ ] **Hardening Checker** — auditoria CIS-lite de servidores Linux em Bash/Python
+- [x] **[Log Sentinel](https://github.com/IlkerSobrinho/log-sentinel)** - detector de ataques em logs SSH/Nginx
+- [x] **[Hardening Checker](https://github.com/IlkerSobrinho/hardening-checker)** - auditoria de hardening Linux estilo CIS
 - [ ] **Port Watch** — monitor de portas com alertas (Nmap + Telegram)
 - [ ] **Homelab IaC** — laboratório de segurança com Docker Compose
 
