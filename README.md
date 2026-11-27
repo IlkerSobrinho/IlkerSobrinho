@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
   
   # Olá! Eu sou o Ilker 👋
   
@@ -47,7 +47,7 @@
 | Projeto | Descrição | Tecnologias |
 |---------|-----------|-------------|
 | **[Network Auditor](https://github.com/IlkerSobrinho/network-auditor)** | Mapeamento de rede, detecção de ARP Spoofing e varredura de portas com Nmap | Python, Scapy, Nmap |
-| **[iAxSpam](https://github.com/IlkerSobrinho/iAxSpam)** ⭐ | Detector de phishing/spam em PT-BR: ensemble de ML, análise de URLs e UI moderna | Python, scikit-learn, Gradio, pytest |
+| **[iAxSpam 2.0](https://github.com/IlkerSobrinho/iAxSpam-2.0)** ⭐ | Detector de phishing/spam em PT-BR: ensemble de ML, análise de URLs e UI moderna | Python, scikit-learn, Gradio, pytest |
 | **[Sistema Auth](https://github.com/IlkerSobrinho/sistema-auth)** | Arquitetura de autenticação e hardening de servidores | MariaDB, Segurança |
 
 ---
@@ -81,3 +81,4 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
+
