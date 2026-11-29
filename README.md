@@ -62,13 +62,16 @@
 
 ---
 
-### 🧭 Em construção (plano de estudos)
+### 🗺️ Roadmap & Próximas Evoluções
 
-- [x] **[iAxSpam 2.0](https://github.com/IlkerSobrinho/iAxSpam-2.0)** — ensemble de ML + análise de URLs + UI Gradio *(próximo passo: API REST + Docker + `.eml`)*
-- [x] **[Log Sentinel](https://github.com/IlkerSobrinho/log-sentinel)** — detector de ataques em logs SSH/Nginx
-- [x] **[Hardening Checker](https://github.com/IlkerSobrinho/hardening-checker)** — auditoria de hardening Linux estilo CIS
-- [ ] **Port Watch** — monitor de portas com alertas (Nmap + Telegram)
-- [ ] **Homelab IaC** — laboratório de segurança com Docker Compose
+**Evoluções planejadas em projetos publicados**
+- [ ] **[iAxSpam 2.0](https://github.com/IlkerSobrinho/iAxSpam-2.0)** — API REST (FastAPI), empacotamento Docker e parser de cabeçalhos `.eml` (SPF/DKIM/Reply-To)
+- [ ] **[Log Sentinel](https://github.com/IlkerSobrinho/log-sentinel)** — modo `--follow` (tempo real), bloqueio automático via `ufw`/`iptables` e alertas via Telegram
+- [ ] **[Hardening Checker](https://github.com/IlkerSobrinho/hardening-checker)** — controles CIS adicionais (`auditd`, `cron`, opções de montagem) e exportação em HTML
+
+**Novos projetos planejados**
+- [ ] **Port Watch** — monitor de portas com alertas automatizados (Nmap + Telegram)
+- [ ] **Homelab IaC** — laboratório de segurança e redes reproduzível com Docker Compose
 
 ---
 
